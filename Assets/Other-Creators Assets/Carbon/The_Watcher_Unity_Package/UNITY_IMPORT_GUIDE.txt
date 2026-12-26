@@ -1,0 +1,40 @@
+====================================================================
+THE WATCHER (Сторож) - UNITY RUNNER QUICK-START IMPORT GUIDE
+====================================================================
+Asset Summary:
+  - Mesh:       1 single SkinnedMeshRenderer (The_Watcher_Mesh)
+  - Polycount:  6548 triangles (crisp low-poly, mobile & PC ready)
+  - Material:   1 single opaque PBR material (M_The_Watcher = 1 Draw Call!)
+  - Textures:   2048x2048 baked PBR atlas (zero painting or alpha bugs)
+  - Animations: All 7 Runner Gameplay Clips included in FBX & Blend:
+                  * Idle         (Hero watchman breathing + lantern sway)
+                  * Run          (24-frame graveyard sprint loop)
+                  * Dodge_Left   ([A] instant lane switch left)
+                  * Dodge_Right  ([D] instant lane switch right)
+                  * Jump         ([Space] hurdle leap over coffins/pits)
+                  * Slide        ([S] low slide under spiked log traps)
+                  * Pause_Rest   ([Esc] seated breather pose)
+
+30-SECOND UNITY IMPORT STEPS (URP / Built-in Standard):
+1. Copy 'The_Watcher.fbx' and the 'Textures/' folder into Unity
+   (e.g. 'Assets/Characters/TheWatcher/').
+
+2. Select 'The_Watcher.fbx' in Unity's Project window:
+   - [Rig Tab]: Set Animation Type to 'Generic' (recommended so the
+     Lantern & Watch prop bones animate automatically!), then click 'Apply'.
+   - [Animation Tab]: Enable 'Loop Time' on 'Idle', 'Run', and 'Pause_Rest',
+     then click 'Apply'.
+   - [Materials Tab]: Click 'Extract Materials...' to create 'M_The_Watcher'.
+
+3. Assign the 3 Textures onto 'M_The_Watcher':
+   - Base Map / Albedo:   Textures/The_Watcher_Albedo.png
+   - Metallic Map:        Textures/The_Watcher_MetallicSmoothness.png
+                          (Packed: Red = Metallic, Alpha = Smoothness;
+                           set Smoothness slider to 1.0)
+   - Emission (Check ON): Textures/The_Watcher_Emission.png
+                          (Set HDR Emission intensity to ~2.5 for Bloom!)
+
+4. OPTIONAL (Dynamic Lantern Light on Ground & Tombstones):
+   In the Hierarchy, expand 'The_Watcher -> The_Watcher_Rig -> ... -> Hand.R -> Lantern'
+   and add a Unity Point Light (Color: #FF9E2B, Range: 3.5, Intensity: 1.8).
+====================================================================

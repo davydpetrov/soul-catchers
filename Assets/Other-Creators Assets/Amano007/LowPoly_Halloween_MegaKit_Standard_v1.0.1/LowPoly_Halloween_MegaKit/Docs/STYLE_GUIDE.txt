@@ -1,0 +1,158 @@
+AMANO PROPS - STYLE GUIDE (Halloween MegaKit v1.0.0)
+=========================================================
+
+1. SCALE
+   - 1 unit = 1 meter. Wall height 3.0 m, door opening 1.1 x 2.2 m, table 0.76 m, chair seat 0.46 m,
+     gravestones 0.6 to 1.4 m, mausoleum 3.4 m.
+2. GRID
+   - 2 m modular grid. Walls 2 x 3 m centered on the grid line, floors 2 x 2 m (top at z = 0).
+   - Roof slopes span one 2 m cell and rise 1.5 m; the ridge piece caps two slopes back to back.
+   - Iron fence sections and cemetery walls are 2 m long, the iron gate fills a 2 m opening.
+3. ORIGINS AND ORIENTATION
+   - Origin on the floor at the center of the footprint; front faces -Y in Blender.
+   - Wall items: back on the wall plane. Hanging items: origin at the hook.
+   - Moving parts: separate child objects, pivot on the hinge (<Asset>_Leaf / _Lid / _Door / _Left / _Right).
+4. PALETTES
+   - ONE texture: Textures/props_palette.png, 16 x 16 cells of 16 px (256 x 256 px).
+   - Every face is UV-mapped to the CENTER of one cell: no texture painting.
+   - Row 5 holds the glow colors; the emission map lights them in engines that support it.
+   - Classic (orange / purple), Night (moonlight blue), Pastel (cute spooky), Blood (red): same UVs, swap the
+     palette AND the matching emission map.
+   - Colors are only ever ADDED; rows 8-15 are reserved for free updates.
+5. STYLE
+   - Low poly, flat shaded, small bevels; 20 to 2,500 faces per asset.
+   - Objects only: no characters (no zombies, full skeletons, ghosts, witches, vampires, scarecrows), no real
+     brands, no readable text, no occult symbols. Skulls and loose bones are props.
+6. NAMING
+   - Family_Variant (Gravestone_Round, Pumpkin_Carved_Scary, Wall_Window_Broken...).
+   - Existing file names, scales and pivots never change in updates.
+
+PALETTE TABLE (index -> name -> color -> cell column,row)
+    0  wood_dark      #3A2A22  0,0
+    1  wood           #5E4232  1,0
+    2  wood_light     #86654A  2,0
+    3  wood_pale      #B08C64  3,0
+    4  wood_grey      #6E665E  4,0
+    5  wood_black     #2A2226  5,0
+    6  wood_red       #6A2E2A  6,0
+    7  straw          #C8A85A  7,0
+    8  rope           #A88A5A  8,0
+    9  leather        #5A3424  9,0
+   10  leather_dark   #3A2218  10,0
+   11  paper          #E8DCC0  11,0
+   12  parchment      #D8C490  12,0
+   13  cardboard      #A8845A  13,0
+   14  cork           #9A7448  14,0
+   15  bark           #4A3A30  15,0
+   16  stone_dark     #3E4048  0,1
+   17  stone          #62646E  1,1
+   18  stone_light    #8E9098  2,1
+   19  stone_moss     #5A6A4A  3,1
+   20  marble         #C8C6C0  4,1
+   21  marble_dark    #9A9894  5,1
+   22  granite        #4A4650  6,1
+   23  dirt           #4A3A2C  7,1
+   24  dirt_dark      #2E241C  8,1
+   25  dirt_light     #6E5640  9,1
+   26  moss           #4A5E2E  10,1
+   27  grass_dead     #8A7A4A  11,1
+   28  ash            #5A5A5E  12,1
+   29  slate          #34363E  13,1
+   30  brick          #6A3A30  14,1
+   31  plaster        #B0A898  15,1
+   32  iron_dark      #24262E  0,2
+   33  iron           #44484F  1,2
+   34  iron_light     #7A808A  2,2
+   35  rust           #7A3E22  3,2
+   36  rust_light     #A85A2E  4,2
+   37  brass          #A8823A  5,2
+   38  gold           #D8A838  6,2
+   39  gold_dark      #9A7020  7,2
+   40  silver         #C0C4CC  8,2
+   41  bronze         #8A6A34  9,2
+   42  verdigris      #4A7A6A  10,2
+   43  copper         #B0603A  11,2
+   44  black          #141218  12,2
+   45  white          #ECECEC  13,2
+   46  cobweb         #D8D8E4  14,2
+   47  chain          #5A5E66  15,2
+   48  pumpkin        #D8681A  0,3
+   49  pumpkin_dark   #A8460E  1,3
+   50  pumpkin_light  #F08C30  2,3
+   51  pumpkin_white  #E8E0CC  3,3
+   52  pumpkin_green  #6A8A3A  4,3
+   53  pumpkin_inner  #E8A040  5,3
+   54  stem           #5A5A2A  6,3
+   55  vine           #3E5A24  7,3
+   56  leaf_dead      #8A6A2A  8,3
+   57  leaf_red       #9A3A1E  9,3
+   58  gourd_yellow   #D8B040  10,3
+   59  apple_red      #B02A2A  11,3
+   60  caramel        #B8742A  12,3
+   61  hay            #D0B060  13,3
+   62  mushroom       #A89880  14,3
+   63  beak           #3A3632  15,3
+   64  purple         #5A2A7A  0,4
+   65  purple_dark    #3A1A52  1,4
+   66  purple_light   #8A5AB0  2,4
+   67  velvet_red     #7A1A26  3,4
+   68  velvet_dark    #4A0E18  4,4
+   69  cloth_black    #1E1A22  5,4
+   70  cloth_grey     #7A767E  6,4
+   71  linen          #D8D0BC  7,4
+   72  sheet          #C8C4B8  8,4
+   73  green_dark     #2A4A32  9,4
+   74  teal           #2A6A6A  10,4
+   75  orange_cloth   #D87A2A  11,4
+   76  lavender       #A890C8  12,4
+   77  curtain        #5A2030  13,4
+   78  carpet         #6A2A3A  14,4
+   79  feather        #1C1A24  15,4
+   80  flame_yellow   #FFD860  0,5
+   81  flame_orange   #FF8A28  1,5
+   82  glow_pumpkin   #FFB030  2,5
+   83  glow_green     #7AFF6A  3,5
+   84  glow_purple    #C060FF  4,5
+   85  glow_blue      #6AD8FF  5,5
+   86  glow_red       #FF3040  6,5
+   87  ember          #FF5A10  7,5
+   88  slime          #6AC83A  8,5
+   89  fog_green      #5AC890  9,5
+   90  moon           #F0F0D0  10,5
+   91  glow_pink      #FF70D0  11,5
+   92  glow_white     #FFF4D8  12,5
+   93  candle_glow    #FFE8A0  13,5
+   94  glow_teal      #40FFD0  14,5
+   95  glow_dim       #E07020  15,5
+   96  glass          #9AC8D0  0,6
+   97  glass_dark     #2A3A44  1,6
+   98  mirror         #3A4A5A  2,6
+   99  stained_red    #C02838  3,6
+  100  stained_blue   #2A5AD0  4,6
+  101  stained_yellow #F0C030  5,6
+  102  stained_green  #30A050  6,6
+  103  stained_purple #8A30C0  7,6
+  104  potion_pink    #E05AB0  8,6
+  105  potion_orange  #F07A20  9,6
+  106  potion_green   #50D040  10,6
+  107  potion_purple  #9A40E0  11,6
+  108  crystal        #9AE0FF  12,6
+  109  ink            #1E2236  13,6
+  110  water_dark     #1E2E3A  14,6
+  111  blood          #7A0A12  15,6
+  112  bone           #E6DCC0  0,7
+  113  bone_dark      #B0A488  1,7
+  114  wax            #EEE4C8  2,7
+  115  wax_black      #2A2630  3,7
+  116  wax_red        #9A2028  4,7
+  117  candy_white    #F4F0E8  5,7
+  118  candy_pink     #F08AB8  6,7
+  119  candy_mint     #7AD8B0  7,7
+  120  candy_yellow   #F8D040  8,7
+  121  candy_purple   #A050D0  9,7
+  122  chocolate      #5A3220  10,7
+  123  frosting       #F0A050  11,7
+  124  cake           #8A4A2A  12,7
+  125  cream          #F0E0C0  13,7
+  126  eye_white      #F0F0E8  14,7
+  127  iris           #3A8A3A  15,7

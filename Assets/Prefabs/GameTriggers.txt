@@ -1,0 +1,4 @@
+Probably the game triggers of hitting the player
+Will be 2 different triggers: one that will de-
+tect player bumping into object, and the second
+will detect player crushing into object.

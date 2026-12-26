@@ -1,0 +1,2 @@
+Plane is 10 by 10 meters. 
+So 0.6 on X, and 3 on Z scales mean 6 meters wide and 30 meters length
